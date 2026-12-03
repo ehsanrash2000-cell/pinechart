@@ -1,0 +1,2 @@
+# pinechart
+autoupdate
